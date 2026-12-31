@@ -1,10 +1,10 @@
 # MotorClutch for Android
 
-Official Android downloads of [MotorClutch](https://motorclutch.com/), an independent car and motorcycle blog.
+Official Android downloads of [MotorClutch](https://motorclutch.com/), an independent car and bike guide and blog.
 
 **[Download the latest version](https://github.com/vksingh5995/motorclutch-app-releases/releases/latest)**
 
-The app has buying guides and comparisons, crash-test ratings, and tools for EMI, on-road price in India, EV range, fuel cost and resale value. It is free, shows ads, and an account is optional.
+The app has articles, reviews and buying guides from the blog, comparisons, crash-test ratings, My Garage for challans, PUC and insurance dates, and tools for EMI, on-road price in India, EV range, fuel cost and resale value. It is free, shows ads, and an account is optional.
 
 ## Install
 
